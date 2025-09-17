@@ -1,0 +1,34 @@
+fetch("https://pokeapi.co/api/v2/pokemon/pikachu")
+    .then(response => {
+
+        if (!response.ok)
+        {
+            throw new Error("Não foi possível encontrar o item")
+        }
+
+        return response.json();
+    })
+    .then(data => console.log(data))
+    .catch(error => console.error(error));
+
+
+async function fetchData(){
+    try {
+
+        const response = await fetch("https://pokeapi.co/api/v2/pokemon/pikachu");
+
+        if(!response.ok)
+        {
+            throw new Error("Não foi possível encontrar o item")
+        }
+
+        const data = await response.json();
+        console.log(data);
+        
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+
+fetchData();

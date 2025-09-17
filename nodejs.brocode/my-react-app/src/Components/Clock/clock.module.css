@@ -1,0 +1,49 @@
+@font-face{
+ font-family:'digital-clock-font';
+ src: url("..\..\assets\fonts\ticking-timebomb-bb\TickingTimebombBB.ttf");
+}
+
+#clockDiv{
+
+    background-image: url("https://www.clker.com/cliparts/y/s/B/B/h/s/digital-clock-black-white.svg.hi.png");
+
+    background-position: center;
+    background-size: contain; /* 'contain' é ótimo aqui */
+    background-repeat: no-repeat;
+    
+    width: 90vw;
+    max-width: 800px;
+    aspect-ratio: 800 / 330;
+
+    container-type: inline-size;
+
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+/* #couter{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    align-items: center;
+} */
+.test{
+    color: black;
+}
+
+.digits{
+    font-family: 'digital-clock-font', 'Arial Narrow', Arial, sans-serif;
+    font-size: 23cqw; 
+    padding-top: 0; 
+    letter-spacing: 20px; 
+    text-align: center;
+    margin-top: 25px;
+}

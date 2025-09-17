@@ -1,0 +1,13 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.4em;
+}
+
+label, input, button{
+    display: block;
+}
+
+input{
+    margin: 15px 0px;
+    width: 250px;
+}

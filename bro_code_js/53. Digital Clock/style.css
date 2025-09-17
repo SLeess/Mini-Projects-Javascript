@@ -1,0 +1,42 @@
+@font-face{
+    font-family: 'Relogio';
+
+    src: url('fonts/digital-7.ttf') format('truetype');
+    src: url('fonts/digital-7\ \(mono\ italic\).ttf') format('mono');
+}
+
+body{
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.4em;
+    align-content: center;
+    height: 100vh;
+}
+
+
+#clock {
+  background-image: url('https://ecard.enter-media.org/upload/iblock/566/566e8ea4511160fc4233fe96a66967e4.png');
+  background-position: center;
+  background-size: contain; /* 'contain' é ótimo aqui */
+  background-repeat: no-repeat;
+  
+  
+  width: 90vw;
+  max-width: 800px;
+  aspect-ratio: 800 / 330;
+
+  container-type: inline-size;
+
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#clock p {
+  font-family: 'Relogio', sans-serif;
+  font-size: 23cqw; 
+  padding-top: 0; 
+  word-spacing: 0; 
+  text-align: center;
+  margin: 0;
+}

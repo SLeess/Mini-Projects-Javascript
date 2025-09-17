@@ -1,0 +1,79 @@
+@font-face{
+    font-family: 'Relogio';
+
+    src: url('fonts/digital-7.ttf') format('truetype');
+}
+
+@font-face{
+    font-family: 'Relogio-Mono';
+    src: url('fonts/digital-7 (mono italic).ttf') format('truetype');
+}
+
+body{
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.4em;
+    align-content: center;
+    height: 97vh;
+    background-color: blanchedalmond;
+}
+
+h1{
+    text-align: center;
+    font-weight: 600;
+    color: rgb(22, 22, 22)
+}
+
+#contador #timer{
+    font-family: "Relogio-Mono";
+    /* PASSO 2: Substituir o font-size pela função clamp()
+     - Mínimo: 40px (para não ficar minúsculo em telas pequenas)
+     - Ideal: 8cqw (seu valor responsivo)
+     - Máximo: 110px (o limite que você quer)
+    */
+    font-size: clamp(10px, 6cqw, 100px);
+    margin: 10px 0px 0px 0px;
+
+    font-variant-numeric: tabular-nums; 
+}
+
+#contador{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 35vw;
+    max-width: 800px;
+    padding: 15px 0px;
+    margin: auto;
+    border: 1.3px solid black;
+    border-radius: 14px;
+}
+
+.btns{
+    margin-top: 10px;
+}
+
+.btns button{
+    border: none;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin: 0px 3px;
+}
+
+.btns button:hover{
+    cursor: pointer;
+    background-color: aqua;
+}
+
+#startBtn{
+    background-color: green;
+}
+#stopBtn{
+    background-color: red;
+}
+#resetBtn{
+    background-color: blue;
+}
